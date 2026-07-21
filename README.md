@@ -15,4 +15,5 @@
   <li>Reactjs code snippets</li>
   <li>Search node_modules</li>
   <li>Tailwind CSS IntelliSense</li>
+  <li>Thunder Client</li>
 </ol>
